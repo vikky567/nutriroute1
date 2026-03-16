@@ -1,0 +1,31 @@
+/* .feature-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.feature-card:focus,
+.feature-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background-color: #198754;
+  color:white;
+  outline: none;
+  box-shadow: none;
+}  */
+
+.feature-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+   background-color: #198754;
+  color:white;
+}
+
+.feature-card:focus,
+.feature-card:active {
+  outline: none;
+  box-shadow: none;
+}
